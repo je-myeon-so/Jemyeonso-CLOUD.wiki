@@ -4,7 +4,7 @@
 
 ---
 
-### 👉 [서비스 바로가기](#https://jemyeonso.com)
+### 👉 [서비스 바로가기](https://jemyeonso.com)
 <img width="563" height="524" alt="스크린샷 2025-08-10 오후 10 31 18" src="https://github.com/user-attachments/assets/5672bb36-d4f2-4602-815d-e065e3bdacb8" />
 
 ---
