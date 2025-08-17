@@ -25,7 +25,6 @@
 
 - [클라우드 WHY? 문서 - 해커톤](#)
 - [클라우드 WHY? 문서 - MVP](#)
-- [클라우드 WHY? 문서 - Kubernetes(EKS)](#)
 - [클라우드 WHY? 문서 - 운영](#)
 
 ---
@@ -35,7 +34,6 @@
 
 1. [해커톤 당시 아키텍처](https://github.com/je-myeon-so/Jemyeonso-CLOUD/wiki/%ED%95%B4%EC%BB%A4%ED%86%A4-%EB%8B%B9%EC%8B%9C-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98)
 2. [3-Tier-Architecture(Docker)](#)
-3. [EKS](#)
 
 ---
 
@@ -45,7 +43,6 @@
 1. [CI 파이프라인 구축 설계](#)
 2. [CD 파이프라인 구축 설계](#)
 3. [Docker 컨테이너화 배포](#)
-4. [Kubernetes 기반 배포 자동화](#)
 
 ---
 
@@ -55,7 +52,6 @@
 1. [CI 파이프라인 구축 결과](#)
 2. [CD 파이프라인 구축 결과](#)
 3. [Docker 컨테이너화 배포 결과](#)
-4. [Kubernetes 기반 배포 자동화 결과](#)
 
 ---
 
