@@ -14,7 +14,6 @@
 - [아키텍처 (Architecture)](#아키텍처-architecture)
 - [단계 별 설계 문서](#단계-별-설계-문서)
 - [단계 별 결과 문서](#단계-별-결과-문서)
-- [스프린트 정리 및 운영 문서 (Sprint & Management)](#)
 - [트러블슈팅 (Troubleshooting)](#트러블슈팅-troubleshooting)
 - [핵심 기술 (Core Technologies)](#핵심-기술-core-technologies)
 
@@ -40,7 +39,7 @@
 
 ---
 
-## 📌 단계별 설계 문서
+## 📌 단계 별 설계 문서
 각 단계는 설계 의도와 구현 방법을 포함하고 있으며, 실제 배포 환경에 적용 가능한 형태로 작성되었습니다.
 
 1. [CI 파이프라인 구축 설계](#)
