@@ -69,13 +69,13 @@
 ## 💡 핵심 기술 (Core Technologies)
 사용했던 핵심 기술들입니다.
 
-- **클라우드 (Clouds):** [AWS](#)
-- **컨테이너 (Containers):** [Docker](#)
-- **IaC (Infrastructure as Code):** [Terraform](#)
-- **CI/CD:** [GitHub Actions](#)
-- **데이터베이스 (Databases):** [MySQL (EC2)](#)
-- **모니터링 & 로깅:** [Prometheus](#) / [Grafana](#)
-- **VPN:** [OpenVPN](#)
-- **로드밸런싱 & CDN:** [ALB](#) | [CloudFront](#)
-- **DNS & 인증서:** [Route 53](#) | [ACM](#)
-- **스토리지:** [S3](#)
+- **클라우드 (Clouds):** AWS
+- **컨테이너 (Containers):** Docker
+- **IaC (Infrastructure as Code):** Terraform
+- **CI/CD:** GitHub Actions
+- **데이터베이스 (Databases):** MySQL (EC2)
+- **모니터링 & 로깅:** Prometheus / Grafana
+- **VPN:** OpenVPN
+- **로드밸런싱 & CDN:** ALB | CloudFront
+- **DNS & 인증서:** Route 53 | ACM
+- **스토리지:** S3
