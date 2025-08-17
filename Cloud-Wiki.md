@@ -33,7 +33,7 @@
 ## ☁ 아키텍처 (Architecture)
 단계별로 클라우드 아키텍처를 설계하고 발전시킨 과정을 정리했습니다.
 
-1. [해커톤 당시 아키텍처](#)
+1. [해커톤 당시 아키텍처](https://github.com/je-myeon-so/Jemyeonso-CLOUD/wiki/%ED%95%B4%EC%BB%A4%ED%86%A4-%EB%8B%B9%EC%8B%9C-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98)
 2. [3-Tier-Architecture(Docker)](#)
 3. [EKS](#)
 
