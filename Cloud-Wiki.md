@@ -23,7 +23,7 @@
 💡 이 프로젝트를 진행하면서 했던 모든 결정에는 이유가 있었습니다.
 이 문서는 질문하고, 시도하고, 경험하며 쌓아온 선택의 근거를 담았습니다.
 
-- [클라우드 WHY? 문서 - MVP](#)
+- [클라우드 WHY? 문서 - MVP](https://github.com/je-myeon-so/Jemyeonso-CLOUD/wiki/%ED%81%B4%EB%9D%BC%EC%9A%B0%EB%93%9C-WHY%3F-%EB%AC%B8%EC%84%9C-%E2%80%90-MVP)
 - [클라우드 WHY? 문서 - 운영](#)
 
 ---
